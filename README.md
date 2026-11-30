@@ -4,7 +4,7 @@
 
 I build personal projects with Java, Spring Boot, and relational databases. For frontend development I use Angular and TypeScript. I completed LabForWeb’s full-stack program and am looking for my first role in software development.
 
-[Portfolio](https://fabio-zagaria-portfolio.vercel.app/) · [English and Italian CVs](https://github.com/fabiozagaria/curriculum-vitae-fabio-zagaria#curriculum) · [LinkedIn](https://www.linkedin.com/in/fabiozagaria) · [Email](mailto:zagariafabio1999@gmail.com)
+[Portfolio](https://fabiozagaria.com/) · [English and Italian CVs](https://github.com/fabiozagaria/curriculum-vitae-fabio-zagaria#curriculum) · [LinkedIn](https://www.linkedin.com/in/fabiozagaria) · [Email](mailto:zagariafabio1999@gmail.com)
 
 ## Technologies
 
